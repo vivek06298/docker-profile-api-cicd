@@ -24,4 +24,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-profile-api-cicd:latest
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/docker-profile-api-cicd:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/docker-profile-api-cicd:${{ github.sha }}
