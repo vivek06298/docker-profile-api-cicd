@@ -1,0 +1,12 @@
+{
+  "name": "docker-profile-api-cicd",
+  "version": "1.0.0",
+  "description": "A beginner Docker CI/CD project with GitHub Actions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
